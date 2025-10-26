@@ -1,0 +1,4279 @@
+{
+  "menu": [
+    {
+      "id": 1,
+      "name": "دسته بندی کالاها",
+      "link": "",
+      "img": "./icon/menubar.png",
+      "image": "./image/menu/cate.svg",
+      "dropdown": [
+        {
+          "id": 1,
+          "name": "موبایل",
+          "link": "https://www.digikala.com/category-mobile/",
+          "img": "./image/menu/sildebar (1).svg",
+          "dropdown2": [
+            {
+              "id": 1,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 2,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 3,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 4,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 5,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 6,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 7,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 8,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 9,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 10,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 11,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 12,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 13,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 14,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 15,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 16,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 17,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 18,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 19,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 20,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 21,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 22,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 23,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 24,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 25,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 26,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 27,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 28,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 29,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 30,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 31,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 32,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 33,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 34,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 35,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 36,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 37,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 38,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 39,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 40,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 41,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 42,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 43,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 44,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 45,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 46,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 47,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 48,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "لوازم التحریر",
+          "link": "https://www.digikala.com/category-digital-goods/",
+          "img": "./image/menu/sildebar (2).svg",
+          "dropdown2": [
+            {
+              "id": 1,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 2,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 3,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 4,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 5,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 6,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 7,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 8,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 9,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 10,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 11,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 12,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 13,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 14,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 15,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 16,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 17,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 18,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 19,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 20,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 21,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 22,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 23,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 24,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 25,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 26,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 27,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 28,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 29,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 30,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 31,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 32,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 33,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 34,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 35,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 36,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 37,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 38,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 39,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 40,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 41,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 42,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 43,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 44,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 45,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 46,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 47,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 48,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "لپ تاپ",
+          "link": "https://www.digikala.com/category-laptop/",
+          "img": "./image/menu/sildebar (3).svg",
+          "dropdown2": [
+            {
+              "id": 1,
+              "name": "انتخاب موبایل ",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 2,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 3,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 4,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 5,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 6,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 7,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 8,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 9,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 10,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 11,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 12,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "name": "کالای دیجیتال",
+          "link": "https://www.digikala.com/category-digital-goods/",
+          "img": "./image/menu/sildebar (4).svg",
+          "dropdown2": [
+            {
+              "id": 1,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 2,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 3,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 4,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 5,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 6,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 7,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 8,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 9,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 10,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 11,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 12,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 13,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 14,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 15,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 16,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 17,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 18,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 19,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 20,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 21,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 22,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 23,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 24,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 25,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 26,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 27,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 28,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 29,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 30,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 31,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 32,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 33,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 34,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 35,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 36,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 37,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 38,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 39,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 40,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 41,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 42,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 43,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 44,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 45,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 46,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 47,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 48,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "خانه و آشپزخانه",
+          "link": "https://www.digikala.com/category-medical-equipment/",
+          "img": "./image/menu/sildebar (5).svg",
+          "dropdown2": [
+            {
+              "id": 1,
+              "name": "انتخاب موبایل ",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 2,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 3,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 4,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 5,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 6,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 7,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 8,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 9,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 10,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 11,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 12,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "name": "لوازم خانگی برقی",
+
+          "link": "https://www.digikala.com/category-book-and-art/",
+          "img": "./image/menu/sildebar (6).svg",
+          "dropdown2": [
+            {
+              "id": 1,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 2,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 3,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 4,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 5,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 6,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 7,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 8,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 9,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 10,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 11,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 12,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 13,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 14,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 15,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 16,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 17,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 18,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 19,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 20,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 21,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 22,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 23,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 24,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 25,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 26,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 27,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 28,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 29,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 30,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 31,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 32,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 33,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 34,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 35,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 36,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 37,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 38,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 39,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 40,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 41,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 42,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 43,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 44,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 45,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 46,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 47,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 48,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "name": "آرایشی و بهداشتی",
+          "link": "https://www.digikala.com/category-cosmetics-and-hygiene/",
+          "img": "./image/menu/sildebar (7).svg",
+          "dropdown2": [
+            {
+              "id": 1,
+              "name": "انتخاب موبایل ",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 2,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 3,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 4,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 5,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 6,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 7,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 8,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 9,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 10,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 11,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 12,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "ورزش و سفر",
+          "link": "https://www.digikala.com/category-sports-and-travel/",
+          "img": "./image/menu/sildebar (8).svg",
+          "dropdown2": [
+            {
+              "id": 1,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 2,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 3,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 4,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 5,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 6,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 7,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 8,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 9,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 10,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 11,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 12,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 13,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 14,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 15,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 16,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 17,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 18,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 19,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 20,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 21,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 22,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 23,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 24,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 25,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 26,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 27,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 28,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 29,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 30,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 31,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 32,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 33,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 34,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 35,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 36,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 37,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 38,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 39,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 40,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 41,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 42,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 43,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 44,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 45,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 46,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 47,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 48,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "name": "مد و پوشاک",
+          "link": "https://www.digikala.com/category-home-and-kitchen/",
+          "img": "./image/menu/sildebar (9).svg",
+          "dropdown2": [
+            {
+              "id": 1,
+              "name": "انتخاب موبایل ",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 2,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 3,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 4,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 5,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 6,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 7,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 8,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 9,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 10,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 11,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 12,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "name": "خودرو و موتور سیکلت  ",
+          "link": "https://www.digikala.com/category-gift-cards-and-gift-cards/",
+          "img": "./image/menu/sildebar (10).svg",
+          "dropdown2": [
+            {
+              "id": 1,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 2,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 3,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 4,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 5,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 6,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 7,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 8,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 9,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 10,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 11,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 12,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 13,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 14,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 15,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 16,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 17,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 18,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 19,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 20,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 21,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 22,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 23,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 24,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 25,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 26,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 27,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 28,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 29,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 30,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 31,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 32,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 33,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 34,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 35,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 36,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 37,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 38,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 39,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 40,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 41,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 42,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 43,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 44,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 45,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 46,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 47,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 48,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "name": "طلا و نقره",
+
+          "link": "https://www.digikala.com/category-electrical-appliances/",
+          "img": "./image/menu/sildebar (11).svg",
+          "dropdown2": [
+            {
+              "id": 1,
+              "name": "انتخاب موبایل ",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 2,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 3,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 4,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 5,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 6,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 7,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 8,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 9,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 10,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 11,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 12,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "سوپر مارکت آنلاین",
+          "link": "https://www.digikala.com/category-online-supermarket/",
+          "img": "./image/menu/sildebar (12).svg",
+          "dropdown2": [
+            {
+              "id": 1,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 2,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 3,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 4,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 5,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 6,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 7,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 8,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 9,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 10,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 11,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 12,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 13,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 14,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 15,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 16,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 17,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 18,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 19,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 20,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 21,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 22,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 23,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 24,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 25,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 26,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 27,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 28,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 29,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 30,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 31,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 32,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 33,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 34,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 35,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 36,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 37,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 38,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 39,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 40,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 41,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 42,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 43,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 44,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 45,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 46,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 47,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 48,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "name": "کتاب و هنر",
+
+          "link": "https://www.digikala.com/category-cosmetics-and-hygiene/",
+          "img": "./image/menu/sildebar (13).svg",
+          "dropdown2": [
+            {
+              "id": 1,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 2,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 3,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 4,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 5,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 6,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 7,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 8,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 9,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 10,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 11,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 12,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 13,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 14,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 15,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 16,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 17,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 18,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 19,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 20,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 21,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 22,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 23,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 24,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 25,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 26,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 27,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 28,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 29,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 30,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 31,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 32,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 33,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 34,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 35,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 36,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 37,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 38,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 39,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 40,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 41,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 42,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 43,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 44,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 45,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 46,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 47,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 48,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "name": " سوپر مارکت آنلاین",
+          "link": "https://www.digikala.com/category-childrens-toys/",
+          "img": "./image/menu/sildebar (14).svg",
+          "dropdown2": [
+            {
+              "id": 1,
+              "name": "انتخاب موبایل ",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 2,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 3,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 4,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 5,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 6,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 7,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 8,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 9,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 10,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 11,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 12,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "name": "اسباب بازی کودک",
+          "link": "https://www.digikala.com/category-childrens-toys/",
+          "img": "./image/menu/sildebar (15).svg",
+          "dropdown2": [
+            {
+              "id": 1,
+              "name": "انتخاب موبایل ",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 2,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 3,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 4,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 5,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 6,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 7,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 8,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 9,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 10,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 11,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 12,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "name": "محصولات بومی ومحلی",
+          "link": "https://www.digikala.com/category-local-and-local-products/",
+          "img": "./image/menu/slidebar17.svg",
+          "dropdown2": [
+            {
+              "id": 1,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 2,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 3,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 4,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 5,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 6,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 7,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 8,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 9,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 10,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 11,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 12,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 13,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 14,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 15,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 16,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 17,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 18,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 19,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 20,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 21,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 22,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 23,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 24,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 25,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 26,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 27,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 28,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 29,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 30,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 31,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 32,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 33,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 34,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 35,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 36,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 37,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 38,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 39,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 40,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 41,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 42,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 43,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 44,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 45,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 46,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 47,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 48,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "name": "ابزار آلات و تجهیزات",
+          "link": "https://www.digikala.com/category-cars-and-motorcycles/",
+          "img": "./image/menu/slidebar16.svg",
+          "dropdown2": [
+            {
+              "id": 1,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 2,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 3,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 4,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 5,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 6,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 7,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 8,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 9,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 10,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 11,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 12,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 13,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 14,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 15,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 16,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 17,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 18,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 19,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 20,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 21,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 22,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 23,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 24,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 25,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 26,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 27,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 28,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 29,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 30,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 31,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 32,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 33,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 34,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 35,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 36,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 37,
+              "name": "موبایل",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 38,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 39,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 40,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 41,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 42,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 43,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 44,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 45,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 46,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 47,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 48,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "name": "پت شاپ",
+          "link": "https://www.digikala.com/category-pet-shop/",
+          "img": "./image/menu/sildebar (12).svg",
+          "dropdown2": [
+            {
+              "id": 1,
+              "name": "انتخاب موبایل ",
+              "link": "https://www.digikala.com/landing/mobile/"
+            },
+            {
+              "id": 2,
+              "name": "آیفون",
+              "link": "https://www.digikala.com/categories/"
+            },
+            {
+              "id": 3,
+              "name": "برندهای مخیلف گوشی",
+              "link": "https://www.digikala.com/category-digital-goods/"
+            },
+            {
+              "id": 4,
+              "name": "برندهای برتر",
+              "link": "https://www.digikala.com/category-smart-watches-and-health-bands/"
+            },
+            {
+              "id": 5,
+              "name": "گوشی براساس قیمت",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 6,
+              "name": "گوشی براسا عملکرد",
+              "link": "https://www.digikala.com/category-mobile-accessories/"
+            },
+            {
+              "id": 7,
+              "name": "گوشی های براساس حافظه داخلی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 8,
+              "name": "رزولوشن عکس",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 9,
+              "name": "قاب گوشی",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 10,
+              "name": "هدفون",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 11,
+              "name": "ساعت و مچ بند هوشمند",
+              "link": "https://www.digikala.com/category-mobile/"
+            },
+            {
+              "id": 12,
+              "name": "اپل واچ",
+              "link": "https://www.digikala.com/category-mobile/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "شگفت انگیزها",
+      "link": "https://www.digikala.com/incredible-offers/",
+      "img": "./icon/sale.png",
+      "dropdown": []
+    },
+    {
+      "id": 3,
+      "name": "سوپر مارکت",
+      "link": "https://www.digikala.com/fresh/?utm_source=digikala-web&utm_medium=home-category",
+      "img": "./icon/basket.png",
+      "dropdown": []
+    },
+    {
+      "id": 4,
+      "name": "طلای دیجیتال",
+      "link": "https://www.digikala.com/wealth/landing/digital-gold/?utm_source=dk&utm_medium=undersearchbutton&utm_campaign=fixbutton",
+      "img": "./icon/gold.png",
+      "dropdown": []
+    },
+    {
+      "id": 5,
+      "name": "پرفروش ترین ها",
+      "link": "https://www.digikala.com/best-selling/",
+      "img": "./icon/hot.png",
+      "dropdown": []
+    },
+    {
+      "id": 6,
+      "name": "سوالی دارید؟",
+      "link": "https://www.digikala.com/faq/",
+      "img": "./icon/white.png",
+      "dropdown": []
+    },
+    {
+      "id": 7,
+      "name": "در دیجی کالا بفروشید!",
+      "link": "https://www.digikala.com/landings/seller-introduction/",
+      "img": "./icon/white.png",
+      "dropdown": []
+    }
+  ],
+
+  "slider": [
+    {
+      "id": 1,
+      "name": "شارژر بی سیم",
+      "image": "./image/slider.jpg"
+    },
+    {
+      "id": 2,
+      "name": " ایرپاد پرو",
+      "image": "./image/slider.2.jpg"
+    },
+    {
+      "id": 3,
+      "name": "میکروفون بی سیم",
+      "image": "./image/slider3.jpg"
+    },
+    {
+      "id": 4,
+      "name": "ظرف های درب چوبی",
+      "image": "./image/slider4.jpg"
+    },
+    {
+      "id": 5,
+      "name": "ماگ مسافرتی",
+      "image": "./image/slider5.jpg"
+    },
+    {
+      "id": 6,
+      "name": "تبلیغات ممنون",
+      "image": "./image/slider6.jpg"
+    },
+    {
+      "id": 7,
+      "name": "امکانات سامسونگ",
+      "image": "./image/slider7.jpg"
+    },
+    {
+      "id": 8,
+      "name": "هندزفری",
+      "image": "./image/slider8.jpg"
+    },
+    {
+      "id": 9,
+      "name": "شارژر بی سیم",
+      "image": "./image/slider.jpg"
+    },
+    {
+      "id": 10,
+      "name": " ایرپاد پرو",
+      "image": "./image/slider.2.jpg"
+    },
+    {
+      "id": 11,
+      "name": "میکروفون بی سیم",
+      "image": "./image/slider3.jpg"
+    },
+    {
+      "id": 12,
+      "name": "ظرف های درب چوبی",
+      "image": "./image/slider4.jpg"
+    },
+    {
+      "id": 13,
+      "name": "ماگ مسافرتی",
+      "image": "./image/slider5.jpg"
+    },
+    {
+      "id": 14,
+      "name": "تبلیغات ممنون",
+      "image": "./image/slider6.jpg"
+    },
+    {
+      "id": 15,
+      "name": "امکانات سامسونگ",
+      "image": "./image/slider7.jpg"
+    },
+    {
+      "id": 16,
+      "name": "هندزفری",
+      "image": "./image/slider8.jpg"
+    },
+    {
+      "id": 17,
+      "name": "شارژر بی سیم",
+      "image": "./image/slider.jpg"
+    },
+    {
+      "id": 18,
+      "name": " ایرپاد پرو",
+      "image": "./image/slider.2.jpg"
+    }
+  ],
+  "slide": [
+    {
+      "id": 1,
+      "image": "./image/slid1.webp"
+    },
+    {
+      "id": 2,
+      "image": "./image/slid2.webp"
+    },
+    {
+      "id": 3,
+      "image": "./image/slid3.webp"
+    },
+    {
+      "id": 4,
+      "image": "./image/slid4.webp"
+    },
+    {
+      "id": 5,
+      "image": "./image/slid5.webp"
+    },
+    {
+      "id": 6,
+      "image": "./image/slid6.webp"
+    },
+    {
+      "id": 7,
+      "image": "./image/slid7.webp"
+    },
+    {
+      "id": 8,
+      "image": "./image/slid8.gif"
+    },
+    {
+      "id": 9,
+      "image": "./image/slid9.webp"
+    }
+  ],
+  "bannerseller": [
+    {
+      "id": 1,
+      "image": "./image/bannerseller.png"
+    }
+  ],
+  "access": [
+    {
+      "id": 1,
+      "name": "سوپر مارکت",
+      "image": "./image/access-img/super market.png"
+    },
+    {
+      "id": 2,
+      "name": "آیفون 17 ببر",
+      "image": "./image/access-img/iphon.png"
+    },
+    {
+      "id": 3,
+      "name": "طلای دیجیتال  ",
+      "image": "./image/access-img/gold.png"
+    },
+    {
+      "id": 4,
+      "name": "دریافت اعتبار",
+      "image": "./image/access-img/validity.png"
+    },
+    {
+      "id": 5,
+      "name": " خرید  fifa26",
+      "image": "./image/access-img/fifa.png"
+    },
+    {
+      "id": 6,
+      "name": "بازگشت به مدرسه",
+      "image": "./image/access-img/school.png"
+    },
+    {
+      "id": 7,
+      "name": "اشتراک پلاس",
+      "image": "./image/access-img/plus.png"
+    },
+    {
+      "id": 8,
+      "name": "سکه طلاتو بفروش",
+      "image": "./image/access-img/coin.png"
+    },
+    {
+      "id": 9,
+      "name": "صنایع دستی",
+      "image": "./image/access-img/Handicrafts.jpg"
+    },
+    {
+      "id": 10,
+      "name": "بیشتر",
+      "image": "./image/access-img/bishtar.png"
+    }
+  ],
+  "amazing": [
+    {
+      "id": 1,
+      "image": "./image/amazing/Amazings.svg",
+      "img": "",
+      "text": "",
+      "svg": "./image/amazing/digi....svg",
+      "price": "",
+      "sale": "",
+      "pastprice": ""
+    },
+    {
+      "id": 2,
+      "image": "./image/amazing/laptop.webp",
+      "img": "",
+      "text": "لپ تاپ asusسری جدید 16 اینچ و لمسی",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۱،۲۰۰،۰۰۰",
+      "sale": "۲۰%",
+      "pastprice": "۲،۰۰۰،۰۰۰"
+    },
+    {
+      "id": 3,
+      "image": "./image/amazing/daftar.webp",
+      "img": "",
+      "text": "دفتر 50 برگ خط دار سیمی رنگی",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۱،۲۰۰،۰۰۰",
+      "sale": "۲۰%",
+      "pastprice": "۲،۰۰۰،۰۰۰"
+    },
+    {
+      "id": 4,
+      "image": "./image/amazing/planner.webp",
+      "img": "",
+      "text": "دفتر پلنر برای برنامه ریزی های روزانه ",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۱،۲۰۰،۰۰۰",
+      "sale": "۲۰%",
+      "pastprice": "۲،۰۰۰،۰۰۰"
+    },
+    {
+      "id": 5,
+      "image": "./image/amazing/vitamin.webp",
+      "img": "",
+      "text": "قرص مولتی ویتامین  برای مصرف روزانه",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۱،۲۰۰،۰۰۰",
+      "sale": "۲۰%",
+      "pastprice": "۲،۰۰۰،۰۰۰"
+    },
+    {
+      "id": 6,
+      "image": "./image/amazing/mobile.webp",
+      "img": "",
+      "text": "گوشی موبایل سامسونگ دوسیم کارت مدلGALAXY...",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۱،۲۰۰،۰۰۰",
+      "sale": "۲۰%",
+      "pastprice": "۲،۰۰۰،۰۰۰"
+    },
+    {
+      "id": 7,
+      "image": "./image/amazing/folicotion.webp",
+      "img": "",
+      "text": "قرص فولیکوژن جهت جلوگیری از ریزش مو",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۱،۲۰۰،۰۰۰",
+      "sale": "۲۰%",
+      "pastprice": "۲،۰۰۰،۰۰۰"
+    },
+    {
+      "id": 8,
+      "image": "./image/amazing/powerbank.webp",
+      "img": "",
+      "text": "پاوربانک شیائومی 1000وات و قدرت نگه داری شارژ ",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۱،۲۰۰،۰۰۰",
+      "sale": "۲۰%",
+      "pastprice": "۲،۰۰۰،۰۰۰"
+    },
+    {
+      "id": 9,
+      "image": "./image/amazing/speakerblu.webp",
+      "img": "",
+      "text": "اسپیکر بولوتوثی سونی ",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۱،۲۰۰،۰۰۰",
+      "sale": "۲۰%",
+      "pastprice": "۲،۰۰۰،۰۰۰"
+    },
+    {
+      "id": 10,
+      "image": "./image/amazing/speaker.webp",
+      "img": "",
+      "text": "  اسپیکر بزرگ سونی مدل خانگی نگهداری شارژ ",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۱،۲۰۰،۰۰۰",
+      "sale": "۲۰%",
+      "pastprice": "۲،۰۰۰،۰۰۰"
+    },
+    {
+      "id": 11,
+      "image": "./image/amazing/abresan.webp",
+      "img": "",
+      "text": " کرم آبرسان ایرانی مناسب پوست های حساس ",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۱،۲۰۰،۰۰۰",
+      "sale": "۲۰%",
+      "pastprice": "۲،۰۰۰،۰۰۰"
+    },
+    {
+      "id": 12,
+      "image": "./image/amazing/bag.webp",
+      "img": "",
+      "text": "کوله برند gigi همراه یا جامدادی ست کوله ",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۱،۲۰۰،۰۰۰",
+      "sale": "۲۰%",
+      "pastprice": "۲،۰۰۰،۰۰۰"
+    }
+  ],
+  "discount": [
+    {
+      "id": 1,
+      "image": "./image/dicount/lux.webp"
+    },
+    {
+      "id": 2,
+      "image": "./image/dicount/joy.webp"
+    },
+    {
+      "id": 3,
+      "image": "./image/dicount/sidbysid.webp"
+    },
+    {
+      "id": 4,
+      "image": "./image/dicount/zarmakaran.webp"
+    }
+  ],
+  "discountt": [
+    {
+      "id": 1,
+      "image": "./image/discountt/number one.webp"
+    },
+    {
+      "id": 2,
+      "image": "./image/discountt/number two.webp"
+    },
+    {
+      "id": 3,
+      "image": "./image/discountt/number three.webp"
+    },
+    {
+      "id": 4,
+      "image": "./image/discountt/number four.webp"
+    }
+  ],
+  "buy1": [
+    {
+      "id": 1,
+      "image": "./image/buy1/voche.webp"
+    },
+    {
+      "id": 2,
+      "image": "./image/buy1/net box.webp"
+    }
+  ],
+  "buy2": [
+    {
+      "id": 1,
+      "image": "./image/buy2/sunskin.webp"
+    },
+    {
+      "id": 2,
+      "image": "./image/buy2/aqua.webp"
+    }
+  ],
+  "digital": [
+    {
+      "id": 1,
+      "img": "/image/digital/covermobile1.jpg"
+    },
+    {
+      "id": 2,
+      "img": "/image/digital/covermobile2.jpg"
+    },
+    {
+      "id": 3,
+      "img": "/image/digital/covermobile3.jpg"
+    },
+    {
+      "id": 4,
+      "img": "image/digital/covermobile4.jpg"
+    },
+
+    {
+      "id": 5,
+      "img": "/image/digital/mobile1.jpg"
+    },
+    {
+      "id": 6,
+      "img": "/image/digital/mobile2.jpg"
+    },
+    {
+      "id": 7,
+      "img": "/image/digital/mobile3.jpg"
+    },
+    {
+      "id": 8,
+      "img": "/image/digital/mobile4.jpg"
+    },
+
+    {
+      "id": 9,
+      "img": "/image/digital/handsfree1.jpg"
+    },
+    {
+      "id": 10,
+      "img": "/image/digital/handsfree2.jpg"
+    },
+    {
+      "id": 11,
+      "img": "/image/digital/handsfree3.jpg"
+    },
+    {
+      "id": 12,
+      "img": "/image/digital/handsfree4.jpg"
+    },
+
+    {
+      "id": 13,
+      "img": "/image/digital/watch1.jpg"
+    },
+    {
+      "id": 14,
+      "img": "/image/digital/watch2.jpg"
+    },
+    {
+      "id": 15,
+      "img": "/image/digital/watch3.jpg"
+    },
+    {
+      "id": 16,
+      "img": "/image/digital/watch4.jpg"
+    }
+  ],
+
+  "seller": [
+    {
+      "id": "۱",
+      "text": " آویز گزدنبند طلا 18 زنانه گالری صادقی پروانه",
+      "image": "./image/seller/seller1.webp"
+    },
+    {
+      "id": "۲",
+      "text": " هدست بی سیم اوی مدل A997BL",
+      "image": "./image/seller/seller2.webp"
+    },
+    {
+      "id": "۳",
+      "text": " پالس اکسیمر چویس مد مدل C29",
+      "image": "./image/seller/seller3.webp"
+    },
+    {
+      "id": "۴",
+      "text": " اسپرسوساز 800میلی لیتر مباشی مدلME-CCM369",
+      "image": "./image/seller/seller4.webp"
+    },
+    {
+      "id": "۵",
+      "text": " سکه گرمی 18 پارسیان طلا و جواهر مدل1500",
+      "image": "./image/seller/seller5.webp"
+    },
+    {
+      "id": "۶",
+      "text": " مبدل برق خودرو صنعتی اینتیمکث کد 1103ظرفیت3000وت",
+      "image": "./image/seller/seller6.webp"
+    },
+    {
+      "id": "۷",
+      "text": " اسپرسوساز 800میلی لیتر مباشی مدلME-CCM369",
+      "image": "./image/seller/seller7.webp"
+    },
+    {
+      "id": "۸",
+      "text": " اسپرسوساز 800میلی لیتر مباشی مدلME-CCM369",
+      "image": "./image/seller/seller8.webp"
+    },
+    {
+      "id": "۹",
+      "text": " پالس اکسیمر چویس مد مدل C29",
+      "image": "./image/seller/seller9.webp"
+    },
+    {
+      "id": "۱۰",
+      "text": " اسپرسوساز 800میلی لیتر مباشی مدلME-CCM369",
+      "image": "./image/seller/seller10.webp"
+    },
+    {
+      "id": "۱۱",
+      "text": " اسپرسوساز 800میلی لیتر مباشی مدلME-CCM369",
+      "image": "./image/seller/seller11.webp"
+    },
+    {
+      "id": "۱۲",
+      "text": " پالس اکسیمر چویس مد مدل C29",
+      "image": "./image/seller/seller12.webp"
+    },
+
+    {
+      "id": "۱۳",
+      "text": " اسپرسوساز 800میلی لیتر مباشی مدلME-CCM369",
+      "image": "./image/seller/seller13.webp"
+    },
+    {
+      "id": "۱۴",
+      "text": " اسپرسوساز 800میلی لیتر مباشی مدلME-CCM369",
+      "image": "./image/seller/seller14.webp"
+    },
+    {
+      "id": "۱۵",
+      "text": " اسپرسوساز 800میلی لیتر مباشی مدلME-CCM369",
+      "image": "./image/seller/seller15.webp"
+    },
+    {
+      "id": "۱۶",
+      "text": " پالس اکسیمر چویس مد مدل C29",
+      "image": "./image/seller/seller16.webp"
+    },
+    {
+      "id": "۱۷",
+      "text": " اسپرسوساز 800میلی لیتر مباشی مدلME-CCM369",
+      "image": "./image/seller/seller17.webp"
+    },
+    {
+      "id": "۱۸",
+      "text": " پالس اکسیمر چویس مد مدل C29",
+      "image": "./image/seller/seller18.webp"
+    }
+  ],
+  "digital2": [
+    {
+      "id": 1,
+      "img": "/image/digital/covermobile1.jpg",
+      "text": "کاور لایت قاب مدل PRL مناسب برای گوشی موبایل شیائومی...",
+      "price": "۳,۶۹۰,۰۰۰"
+    },
+    {
+      "id": 2,
+      "img": "/image/digital/covermobile2.jpg",
+      "text": "کاور لایت قاب مدل PRL مناسب برای گوشی موبایل شیائومی...",
+      "price": "۳,۶۹۰,۰۰۰"
+    },
+    {
+      "id": 3,
+      "img": "/image/digital/covermobile3.jpg",
+      "text": "کاور لایت قاب مدل PRL مناسب برای گوشی موبایل شیائومی...",
+      "price": "۳,۶۹۰,۰۰۰"
+    },
+    {
+      "id": 4,
+      "img": "image/digital/covermobile4.jpg",
+      "text": "کاور لایت قاب مدل PRL مناسب برای گوشی موبایل شیائومی...",
+      "price": "۳,۶۹۰,۰۰۰"
+    },
+
+    {
+      "id": 5,
+      "img": "/image/digital/mobile1.jpg",
+      "text": "کاور لایت قاب مدل PRL مناسب برای گوشی موبایل شیائومی...",
+      "price": "۳,۶۹۰,۰۰۰"
+    },
+    {
+      "id": 6,
+      "img": "/image/digital/mobile2.jpg",
+      "text": "کاور لایت قاب مدل PRL مناسب برای گوشی موبایل شیائومی...",
+      "price": "۳,۶۹۰,۰۰۰"
+    },
+    {
+      "id": 7,
+      "img": "/image/digital/mobile3.jpg",
+      "text": "کاور لایت قاب مدل PRL مناسب برای گوشی موبایل شیائومی...",
+      "price": "۳,۶۹۰,۰۰۰"
+    },
+    {
+      "id": 8,
+      "img": "/image/digital/mobile4.jpg",
+      "text": "کاور لایت قاب مدل PRL مناسب برای گوشی موبایل شیائومی...",
+      "price": "۳,۶۹۰,۰۰۰"
+    },
+
+    {
+      "id": 9,
+      "img": "/image/digital/handsfree1.jpg",
+      "text": "کاور لایت قاب مدل PRL مناسب برای گوشی موبایل شیائومی...",
+      "price": "۳,۶۹۰,۰۰۰"
+    },
+    {
+      "id": 10,
+      "img": "/image/digital/handsfree2.jpg",
+      "text": "کاور لایت قاب مدل PRL مناسب برای گوشی موبایل شیائومی...",
+      "price": "۳,۶۹۰,۰۰۰"
+    },
+    {
+      "id": 11,
+      "img": "/image/digital/handsfree3.jpg",
+      "text": "کاور لایت قاب مدل PRL مناسب برای گوشی موبایل شیائومی...",
+      "price": "۳,۶۹۰,۰۰۰"
+    },
+    {
+      "id": 12,
+      "img": "/image/digital/handsfree4.jpg",
+      "text": "کاور لایت قاب مدل PRL مناسب برای گوشی موبایل شیائومی...",
+      "price": "۳,۶۹۰,۰۰۰"
+    },
+
+    {
+      "id": 13,
+      "img": "/image/digital/watch1.jpg",
+      "text": "کاور لایت قاب مدل PRL مناسب برای گوشی موبایل شیائومی...",
+      "price": "۳,۶۹۰,۰۰۰"
+    },
+    {
+      "id": 14,
+      "img": "/image/digital/watch2.jpg",
+      "text": "کاور لایت قاب مدل PRL مناسب برای گوشی موبایل شیائومی...",
+      "price": "۳,۶۹۰,۰۰۰"
+    },
+    {
+      "id": 15,
+      "img": "/image/digital/watch3.jpg",
+      "text": "کاور لایت قاب مدل PRL مناسب برای گوشی موبایل شیائومی...",
+      "price": "۳,۶۹۰,۰۰۰"
+    },
+    {
+      "id": 16,
+      "img": "/image/digital/watch4.jpg",
+      "text": "کاور لایت قاب مدل PRL مناسب برای گوشی موبایل شیائومی...",
+      "price": "۳,۶۹۰,۰۰۰"
+    }
+  ],
+
+  "category": [
+    {
+      "id": 1,
+      "name": "موبایل",
+      "image": "./image/category/mobile.jpg"
+    },
+    {
+      "id": 2,
+      "name": "طلا و نقره",
+      "image": "./image/category/gold.jpg"
+    },
+    {
+      "id": 3,
+      "name": "لوازم التحریر",
+      "image": "./image/category/Stationery.jpg"
+    },
+    {
+      "id": 4,
+      "name": "تجهیزات پزشکی",
+      "image": "./image/category/Medical.jpg"
+    },
+    {
+      "id": 5,
+      "name": "لپ تاپ",
+      "image": "./image/category/laptap.jpg"
+    },
+    {
+      "id": 6,
+      "name": "کتاب و هنر",
+      "image": "./image/category/art&book.jpg"
+    },
+    {
+      "id": 7,
+      "name": "کالای دیجیتال",
+      "image": "./image/category/digital.jpg"
+    },
+    {
+      "id": 8,
+      "name": "ورزش و سفر",
+      "image": "./image/category/sport.jpg"
+    },
+    {
+      "id": 9,
+      "name": "خانه و آشپزخانه",
+      "image": "./image/category/kitchen.jpg"
+    },
+    {
+      "id": 10,
+      "name": "کارت هدیه و گیفت کارت",
+      "image": "./image/category/gift.jpg"
+    },
+    {
+      "id": 11,
+      "name": "لوازم خانگی برقی",
+      "image": "./image/category/Electrical.jpg"
+    },
+    {
+      "id": 12,
+      "name": "سوپر مارکت آنلاین",
+      "image": "./image/category/supermarket.jpg"
+    },
+    {
+      "id": 13,
+      "name": "آرایشی و بهداشتی",
+      "image": "./image/category/cosmetics.jpg"
+    },
+    {
+      "id": 14,
+      "name": "اسباب بازی کودک",
+      "image": "./image/category/children.jpg"
+    },
+    {
+      "id": 15,
+      "name": "مد و پوشاک",
+      "image": "./image/category/fashion.jpg"
+    },
+    {
+      "id": 16,
+      "name": "محصولات بومی ومحلی",
+      "image": "./image/category/native.jpg"
+    },
+    {
+      "id": 17,
+      "name": "خودرو و موتور سیکلت",
+      "image": "./image/category/car.jpg"
+    },
+    {
+      "id": 18,
+      "name": "پت شاپ",
+      "image": "./image/category/petshop.jpg"
+    }
+  ],
+  "popular": [
+    {
+      "id": 1,
+      "link": "https://www.digikala.com/brand-landing/pril/",
+      "img": "./image/popular/peril.png",
+      "text": "پریل"
+    },
+    {
+      "id": 2,
+      "link": "https://www.digikala.com/brand-landing/persil/",
+      "img": "./image/popular/persil.png",
+      "text": "پرسیل"
+    },
+    {
+      "id": 3,
+      "link": "http://digikala.com/brand/mashad-leather/",
+      "img": "./image/popular/mashhad.jpg",
+      "text": "چرم مشهد"
+    },
+    {
+      "id": 4,
+      "link": "https://www.digikala.com/brand-landing/adata/",
+      "img": "./image/popular/adat.png",
+      "text": "اداتا"
+    },
+    {
+      "id": 5,
+      "link": "https://www.digikala.com/brand-landing/zarin-iran/",
+      "img": "./image/popular/zarin.png",
+      "text": "چینی زرین"
+    },
+    {
+      "id": 6,
+      "link": "https://www.digikala.com/brand/panter/",
+      "img": "./image/popular/panter.jpg",
+      "text": "پنتر"
+    },
+    {
+      "id": 7,
+      "link": "https://www.digikala.com/brand/x-vision/",
+      "img": "./image/popular/x.vision.jpg",
+      "text": "ایکس ویژن"
+    },
+    {
+      "id": 8,
+      "link": "https://www.digikala.com/brand/pemina/",
+      "img": "./image/popular/pmina.png",
+      "text": "پمینا"
+    },
+    {
+      "id": 9,
+      "link": "https://www.digikala.com/brand-landing/neterbit/",
+      "img": "./image/popular/neterbit.png",
+      "text": "نتربیت"
+    },
+    {
+      "id": 10,
+      "link": "https://www.digikala.com/brand-landing/huawei/",
+      "img": "./image/popular/huawei.png",
+      "text": "هواوی"
+    },
+    {
+      "id": 11,
+      "link": "https://www.digikala.com/brand-landing/eurhi-vital/",
+      "img": "./image/popular/eurho.jpg",
+      "text": "پریل"
+    },
+    {
+      "id": 12,
+      "link": "https://www.digikala.com/brand/xiaomi/",
+      "img": "./image/popular/mi.png",
+      "text": "شیامی"
+    },
+    {
+      "id": 13,
+      "link": "https://www.digikala.com/brand/samsung/",
+      "img": "./image/popular/samsung.jpg",
+      "text": "سامسونگ"
+    },
+    {
+      "id": 14,
+      "link": "https://www.digikala.com/brand/lafarrerr/",
+      "img": "./image/popular/lafarrer.png",
+      "text": "لافارر"
+    },
+    {
+      "id": 15,
+      "link": "https://www.digikala.com/brand-landing/my/",
+      "img": "./image/popular/my.png",
+      "text": "مای"
+    },
+    {
+      "id": 16,
+      "link": "https://www.digikala.com/brand/vitalayer/",
+      "img": "./image/popular/vitalaier.png",
+      "text": "وتالایر"
+    },
+    {
+      "id": 17,
+      "link": "https://www.digikala.com/brand/active/",
+      "img": "./image/popular/active.jpg",
+      "text": "اکتیو"
+    },
+    {
+      "id": 18,
+      "link": "https://www.digikala.com/brand/mahya-protein/",
+      "img": "./image/popular/mahia.jpg",
+      "text": "اکتیو"
+    },
+    {
+      "id": 19,
+      "link": "https://www.digikala.com/brand/kalleh/",
+      "img": "./image/popular/kale.png",
+      "text": "کاله"
+    },
+    {
+      "id": 20,
+      "link": "https://www.digikala.com/brand/fresh-by-digikala/",
+      "img": "./image/popular/fresh.png",
+      "text": "فرش"
+    }
+  ],
+
+  "chosen": [
+    {
+      "id": 1,
+      "img": "./image/chosen/chosen1.webp",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۳,۶۹۰,۰۰۰",
+      "cent": "۳۶%",
+      "pastprice": "۹,۶۳۰,۰۰۰"
+    },
+    {
+      "id": 2,
+      "img": "./image/chosen/chosen2.webp",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۳,۶۹۰,۰۰۰",
+      "cent": "۳۶%",
+      "pastprice": "۹,۶۳۰,۰۰۰"
+    },
+    {
+      "id": 3,
+      "img": "./image/chosen/chosen3.webp",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۳,۶۹۰,۰۰۰",
+      "cent": "۳۶%",
+      "pastprice": "۹,۶۳۰,۰۰۰"
+    },
+    {
+      "id": 4,
+      "img": "./image/chosen/chosen4.webp",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۳,۶۹۰,۰۰۰",
+      "cent": "۳۶%",
+      "pastprice": "۹,۶۳۰,۰۰۰"
+    },
+    {
+      "id": 5,
+      "img": "./image/chosen/chosen5.webp",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۳,۶۹۰,۰۰۰",
+      "cent": "۳۶%",
+      "pastprice": "۹,۶۳۰,۰۰۰"
+    },
+    {
+      "id": 6,
+      "img": "./image/chosen/chosen6.webp",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۳,۶۹۰,۰۰۰",
+      "cent": "۳۶%",
+      "pastprice": "۹,۶۳۰,۰۰۰"
+    },
+    {
+      "id": 7,
+      "img": "./image/chosen/chosen7.webp",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۳,۶۹۰,۰۰۰",
+      "cent": "۳۶%",
+      "pastprice": "۹,۶۳۰,۰۰۰"
+    },
+    {
+      "id": 8,
+      "img": "./image/chosen/chosen8.webp",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۳,۶۹۰,۰۰۰",
+      "cent": "۳۶%",
+      "pastprice": "۹,۶۳۰,۰۰۰"
+    },
+    {
+      "id": 9,
+      "img": "./image/chosen/chosen9.webp",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۳,۶۹۰,۰۰۰",
+      "cent": "۳۶%",
+      "pastprice": "۹,۶۳۰,۰۰۰"
+    },
+    {
+      "id": 10,
+      "img": "./image/chosen/chosen9.webp",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۳,۶۹۰,۰۰۰",
+      "cent": "۳۶%",
+      "pastprice": "۹,۶۳۰,۰۰۰"
+    },
+    {
+      "id": 11,
+      "img": "./image/chosen/chosen9.webp",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۳,۶۹۰,۰۰۰",
+      "cent": "۳۶%",
+      "pastprice": "۹,۶۳۰,۰۰۰"
+    },
+    {
+      "id": 12,
+      "img": "./image/chosen/chosen12.webp",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۳,۶۹۰,۰۰۰",
+      "cent": "۳۶%",
+      "pastprice": "۹,۶۳۰,۰۰۰"
+    },
+    {
+      "id": 13,
+      "img": "./image/chosen/chosen13.webp",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۳,۶۹۰,۰۰۰",
+      "cent": "۳۶%",
+      "pastprice": "۹,۶۳۰,۰۰۰"
+    },
+    {
+      "id": 14,
+      "img": "./image/chosen/chosen14.webp",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۳,۶۹۰,۰۰۰",
+      "cent": "۳۶%",
+      "pastprice": "۹,۶۳۰,۰۰۰"
+    },
+    {
+      "id": 15,
+      "img": "./image/chosen/chosen15.webp",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۳,۶۹۰,۰۰۰",
+      "cent": "۳۶%",
+      "pastprice": "۹,۶۳۰,۰۰۰"
+    },
+    {
+      "id": 16,
+      "img": "./image/chosen/chosen16.webp",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۳,۶۹۰,۰۰۰",
+      "cent": "۳۶%",
+      "pastprice": "۹,۶۳۰,۰۰۰"
+    },
+    {
+      "id": 17,
+      "img": "./image/chosen/chosen17.webp",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۳,۶۹۰,۰۰۰",
+      "cent": "۳۶%",
+      "pastprice": "۹,۶۳۰,۰۰۰"
+    },
+    {
+      "id": 18,
+      "img": "./image/chosen/chosen18.webp",
+      "svg": "./image/amazing/tooman.svg",
+      "price": "۳,۶۹۰,۰۰۰",
+      "cent": "۳۶%",
+      "pastprice": "۹,۶۳۰,۰۰۰"
+    }
+  ],
+  "hot": [
+    {
+      "id": "۱",
+      "text": " آویز گزدنبند طلا 18 زنانه گالری صادقی پروانه",
+      "image": "./image/hot/hot1.webp"
+    },
+    {
+      "id": "۲",
+      "text": " هدست بی سیم اوی مدل A997BL",
+      "image": "./image/hot/hot2.webp"
+    },
+    {
+      "id": "۳",
+      "text": " پالس اکسیمر چویس مد مدل C29",
+      "image": "./image/hot/hot3.webp"
+    },
+    {
+      "id": "۴",
+      "text": " اسپرسوساز 800میلی لیتر مباشی مدلME-CCM369",
+      "image": "./image/hot/hot4.webp"
+    },
+    {
+      "id": "۵",
+      "text": " سکه گرمی 18 پارسیان طلا و جواهر مدل1500",
+      "image": "./image/hot/hot5.webp"
+    },
+    {
+      "id": "۶",
+      "text": " لپ تاپ 15.6 اینچی لنوو مدلLOQ",
+      "image": "./image/hot/hot6.webp"
+    },
+    {
+      "id": "۷",
+      "text": " هدفون بلوتوثی نایتینگ مدل CMF",
+      "image": "./image/hot/hot7.webp"
+    },
+    {
+      "id": "۸",
+      "text": " کبف نظم دهنده فوروارد مدل FC369",
+      "image": "./image/hot/hot8.webp"
+    },
+    {
+      "id": "۹",
+      "text": " مبدل برق خودرو صنعتی اینتیمکث کد 1103ظرفیت3000وت",
+      "image": "./image/hot/hot9.webp"
+    },
+    {
+      "id": "۱۰",
+      "text": " پپیچ گوشتی جغجغه ای سانشنگ مدلSS369",
+      "image": "./image/hot/hot10.webp"
+    },
+    {
+      "id": "۱۱",
+      "text": " سلفون پیک نیک مدل محافظ غذا کدP70 بندی 60عددی",
+      "image": "./image/hot/hot11.webp"
+    },
+    {
+      "id": "۱۲",
+      "text": "سکه گرمی طلا عیار یگانه پارسیان پایتخت مدل زرفروشان",
+      "image": "./image/hot/hot12.webp"
+    },
+
+    {
+      "id": "۱۳",
+      "text": "خردکن پاناسونیک مدل4+6 ",
+      "image": "./image/hot/hot13.webp"
+    },
+    {
+      "id": "۱۴",
+      "text": "روکش صندلی خودرو هایکو طرح دلتا مناسب برای تیبا ",
+      "image": "./image/hot/hot14.webp"
+    },
+    {
+      "id": "۱۵",
+      "text": "سرویس غذا خوری26 6نفر گلدن اوپال مدل هورکا ",
+      "image": "./image/hot/hot15.webp"
+    },
+    {
+      "id": "۱۶",
+      "text": " پاوربانک آیرنچ مدل 369 ظرفیت 20000میلی آمپر",
+      "image": "./image/hot/hot16.webp"
+    },
+    {
+      "id": "۱۷",
+      "text": " سوتین ؤله ای فری برای مدل369",
+      "image": "./image/hot/hot17.webp"
+    },
+    {
+      "id": "۱۸",
+      "text": " قهوه ساز وینسنت مدل963",
+      "image": "./image/hot/hot18.webp"
+    }
+  ],
+  "read": [
+    {
+      "id": 1,
+      "img": "./image/read/read1.webp",
+      "text": "OpenAI با مدل هوش مصنوعی Sora 2 مرزهای واقعیت را جابه‌جا کرد"
+    },
+    {
+      "id": 2,
+      "img": "./image/read/read2.webp",
+      "text": "جدیدترین مدل فرش پذیرایی؛ از مدرن و مینیمال تا کلاسیک و سلطنتی"
+    },
+    {
+      "id": 3,
+      "img": "./image/read/read3.webp",
+      "text": "ثبت‌نام حراج سکه بانک مرکزی (مهر ۱۴۰۴)"
+    },
+    {
+      "id": 4,
+      "img": "./image/read/read4.webp",
+      "text": "عوارض قرص سیپروفلوکساسین ۵۰۰ چیست؟"
+    }
+  ],
+  "footer": [
+    {
+      "id": 1,
+      "img": "./image/footer/footer1.svg",
+      "text": "امکان تحویل اکسپرس"
+    },
+    {
+      "id": 2,
+      "img": "./image/footer/footer2.svg",
+      "text": "امکان پرداخت درمحل"
+    },
+    {
+      "id": 1,
+      "img": "./image/footer/footer3.svg",
+      "text": "7روز هفته ،24ساعته"
+    },
+    {
+      "id": 1,
+      "img": "./image/footer/footer4.svg",
+      "text": "  7روز ضمانت بازگشت کالا"
+    },
+    {
+      "id": 1,
+      "img": "./image/footer/footer5.svg",
+      "text": " ضمانت اصل بودن کالا"
+    }
+  ],
+  "footer2": [
+    {
+      "id": 1,
+      "image": "./image/footerB/FB1.svg"
+    },
+    {
+      "id": 2,
+      "image": "./image/footerB/FB2.svg"
+    },
+    {
+      "id": 3,
+      "image": "./image/footerB/FB3.svg"
+    },
+    {
+      "id": 4,
+      "image": "./image/footerB/FB4.svg"
+    },
+    {
+      "id": 5,
+      "image": "./image/footerB/FB5.svg"
+    },
+    {
+      "id": 6,
+      "image": "./image/footerB/FB6.svg"
+    },
+    {
+      "id": 7,
+      "image": "./image/footerB/FB7.svg"
+    },
+    {
+      "id": 8,
+      "image": "./image/footerB/FB8.svg"
+    },
+    {
+      "id": 9,
+      "image": "./image/footerB/FB9.svg"
+    },
+    {
+      "id": 10,
+      "image": "./image/footerB/FB10.svg"
+    },
+    {
+      "id": 11,
+      "image": "./image/footerB/FB11.svg"
+    },
+    {
+      "id": 12,
+      "image": "./image/footerB/FB12.svg"
+    },
+    {
+      "id": 13,
+      "image": "./image/footerB/FB13.svg"
+    },
+    {
+      "id": 14,
+      "image": "./image/footerB/FB14.svg"
+    },
+    {
+      "id": 14,
+      "image": "./image/footerB/FB14.svg"
+    }
+  ]
+}

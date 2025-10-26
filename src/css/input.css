@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@import "../../node_modules/swiper/swiper-bundle.min.css";
+@import "../css/custom.css";
+
+@theme {
+  --breakpoint-mb: 0px;
+  --breakpoint-ds: 1040px;
+  --breakpoint-sl: 1300px;
+}
+@font-face {
+  font-family: iran;
+  src: url(/font/iran/IRANYekanWeb.eot);
+  src: url(/font/iran/IRANYekanWeb.ttf);
+  src: url(/font/iran/IRANYekanWeb.woff);
+  src: url(/font/iran/IRANYekanWeb.woff2);
+}
